@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Open the Envelope</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="envelope-container">
+
+    <div class="envelope" id="envelope">
+        <div class="top"></div>
+        <div class="top"></div>
+        <div class="bottom"></div>
+        <div class="shadow"></div>
+    </div>
+
+    <button class="open-btn" onclick="openLetter()">💌 Open Letter</button>
+
+    <div id="letter" class="letter hidden">
+        <h2>💖 A Message For You</h2>
+        <p>
+            I’ve been meaning to tell you this…<br><br>
+            You are the gayest friend i met, my dihh stands when you bend down<br>
+            keep it up bro ill score you one day.<br><br>
+            <strong>can i bang u. ❤️</strong>
+        </p>
+    </div>
+</div>
+
+<script>
+    function openLetter() {
+        document.getElementById("envelope").classList.add("open");
+        document.getElementById("letter").classList.remove("hidden");
+    }
+</script>
+
+</body>
+</html>
